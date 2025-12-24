@@ -1,0 +1,74 @@
+body{
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+.outercontainer{
+    width: 320px;
+    height: 600px;
+    background-color: black;
+    border-radius: 40px;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.viewcontainer{
+    height: 120px;
+    color: white;
+    font-size: 48px;
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-end;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+.keypadcontainer{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+.calbutton{
+    height: 65px;
+    border-radius: 50%;
+    border: none;
+    font-size: 24px;
+    color: white;
+    cursor: pointer;
+    transition: all 0.15s ease;
+}
+
+.calbutton:hover{
+    filter: brightness(1.2);
+    transform: scale(1.05);
+}
+
+.calbutton:active{
+    transform: scale(0.95);
+}
+
+.greystyle{
+    background-color: #333;
+}
+
+.silverstyle{
+    background-color: #a5a5a5;
+    color: black;
+}
+
+.orangestyle{
+    background-color: #f1a33c;
+    font-size: 28px;
+}
+
+.zerokey{
+    grid-column: span 2;
+    border-radius: 35px;
+    text-align: left;
+    padding-left: 25px;
+}
